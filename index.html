@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Human Loop — AI audits, dashboards & websites for human-centered businesses</title>
+  <meta name="description" content="The Human Loop helps companies find where AI can quietly simplify their workflows. AI audits, simple dashboards, and clean websites — built by Lim Siyu, a psychology student turned AI consultant.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Human Loop">
+  <meta property="og:description" content="AI audits, dashboards, and websites — built with humans in mind.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts: Boska (display) + General Sans (body) — Fontshare -->
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,700,400i,500i&f[]=general-sans@300,400,500,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+
+  <!-- Calendly widget styles -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+
+  <!-- Favicon (inline SVG — loop mark) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b85a3c'/%3E%3Cpath d='M10 16c0-3.3 2.7-6 6-6s6 2.7 6 6-2.7 6-6 6c-2.2 0-4.1-1.2-5.2-3' stroke='%23faf6ee' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='10' cy='19' r='1.6' fill='%23faf6ee'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ============================================ HEADER ============================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#top" class="nav__brand" aria-label="The Human Loop — home">
+          <!-- Logo: loop symbol -->
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <circle cx="20" cy="20" r="19" fill="currentColor" opacity="0.08"/>
+            <path d="M13 20a7 7 0 1 0 7-7 7 7 0 0 0-6.4 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+            <circle cx="13" cy="23" r="2" fill="currentColor"/>
+          </svg>
+          <span>The Human Loop</span>
+        </a>
+
+        <ul class="nav__links" role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#why">Why</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div style="display:flex; align-items:center; gap: var(--space-2);">
+          <button class="theme-toggle" data-theme-toggle aria-label="Switch theme">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <a href="#contact" class="nav__cta">
+            Book a call
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <button class="nav__mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#about">About</a>
+      <a href="#why">Why</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="mobile-menu__cta">
+        Book a call
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================================ HERO ============================================ -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__inner">
+          <div>
+            <span class="hero__eyebrow">A consultancy of one — based in Singapore</span>
+            <h1>AI that <em>quietly</em> takes work off your plate.</h1>
+            <p class="hero__lede">
+              I help small teams find the boring, repetitive parts of their day — the ones that drain energy — and replace them with simple AI workflows, dashboards, and tools that just work.
+            </p>
+            <div class="hero__cta-row">
+              <a href="#contact" class="btn btn--primary">
+                Book a free intro call
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#services" class="btn btn--ghost">See what I do</a>
+            </div>
+          </div>
+
+          <!-- Hero loop illustration -->
+          <div class="hero__visual" aria-hidden="true">
+            <svg class="hero__loop" viewBox="0 0 400 500" fill="none" preserveAspectRatio="xMidYMid meet" overflow="visible" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="loopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="currentColor" stop-opacity="0.9"/>
+                  <stop offset="100%" stop-color="currentColor" stop-opacity="0.4"/>
+                </linearGradient>
+              </defs>
+              <!-- Big loop -->
+              <path d="M 200 100
+                       C 320 100, 360 200, 320 280
+                       C 280 360, 180 380, 120 320
+                       C 60 260, 80 160, 160 130
+                       C 240 100, 320 140, 340 220"
+                    stroke="url(#loopGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <!-- Inner loop -->
+              <ellipse cx="200" cy="240" rx="100" ry="80" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.4" stroke-dasharray="2 6"/>
+              <!-- Human side -->
+              <g transform="translate(105, 295)">
+                <circle r="22" fill="currentColor" opacity="0.15"/>
+                <circle r="6" fill="currentColor"/>
+                <text x="0" y="48" font-family="General Sans, sans-serif" font-size="11" fill="currentColor" text-anchor="middle" font-weight="500" opacity="0.7" letter-spacing="2">HUMAN</text>
+              </g>
+              <!-- AI side -->
+              <g transform="translate(275, 195)">
+                <rect x="-22" y="-22" width="44" height="44" rx="10" fill="currentColor" opacity="0.15"/>
+                <rect x="-6" y="-6" width="12" height="12" rx="2" fill="currentColor"/>
+                <text x="0" y="48" font-family="General Sans, sans-serif" font-size="11" fill="currentColor" text-anchor="middle" font-weight="500" opacity="0.7" letter-spacing="2">AI</text>
+              </g>
+              <!-- Small dots floating -->
+              <circle cx="80" cy="180" r="3" fill="currentColor" opacity="0.4"/>
+              <circle cx="340" cy="380" r="2" fill="currentColor" opacity="0.5"/>
+              <circle cx="180" cy="420" r="2.5" fill="currentColor" opacity="0.3"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ ABOUT ============================================ -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__photo-wrap reveal">
+            <img class="about__photo" src="./assets/siyu-headshot.jpg" alt="Portrait of Lim Siyu, founder of The Human Loop, smiling outdoors with a lakeside background.">
+            <p class="about__photo-caption">Lim Siyu · Founder</p>
+          </div>
+
+          <div class="about__body reveal">
+            <span class="section-eyebrow">About me</span>
+            <h2 class="section-title">Probably not who you'd expect to be helping with <em>AI.</em></h2>
+
+            <p>Hi, I'm Lim Siyu — a psychology undergrad at the National University of Singapore, and probably not who you'd expect to be helping businesses with AI.</p>
+
+            <p>Here's the thing: I discovered that using AI well isn't really about coding. It's about prompting, asking the right questions, and knowing where it fits into how people actually work. Once I saw that, I couldn't unsee how many everyday business workflows could be simpler, faster, and less draining — if AI was just used correctly.</p>
+
+            <blockquote class="about__pullquote">
+              "Machines can't replace human feeling — but there are angles we haven't touched yet."
+            </blockquote>
+
+            <p>That's where I come in. I help companies spot those moments and build small, practical tools — dashboards, automations, websites — that quietly take work off their plate.</p>
+
+            <p>My psychology background isn't separate from this. It's the lens. I care about how people actually adopt new tools, not just whether the tech works. And longer-term, I'm exploring how AI and psychology might intersect in spaces like therapy — because while machines can't replace human feeling, there may be angles we haven't touched yet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ WHY / PHILOSOPHY ============================================ -->
+    <section class="why" id="why">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-eyebrow">Why I do this</span>
+          <h2 class="section-title">AI everywhere. Used well, <em>almost</em> nowhere.</h2>
+          <p class="section-intro">
+            Most people I know use AI superficially — a quick prompt here, a copy-paste there. Once you learn to use it properly, the difference is night and day. Here's what guides how I work.
+          </p>
+        </div>
+
+        <div class="why__grid">
+          <div class="why-card reveal">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 0 1 10 10c0 4-2 7-5 9"/>
+                <path d="M12 2a10 10 0 0 0-10 10c0 4 2 7 5 9"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3>People first, tools second</h3>
+            <p>Tech that doesn't fit how your team actually works gets ignored. I think about adoption before automation — the human side of the loop matters as much as the AI.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12h4l3-9 4 18 3-9h4"/>
+              </svg>
+            </div>
+            <h3>Small wins, not grand overhauls</h3>
+            <p>I'd rather automate one painful weekly task this month than promise a full digital transformation. Real progress comes from compounding small fixes.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 3"/>
+              </svg>
+            </div>
+            <h3>Prompting > coding</h3>
+            <p>The best AI work today is mostly about asking sharp questions and structuring outputs — not building from scratch. That's why a non-engineer can still build powerful tools.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19V5"/>
+                <path d="M20 19V5"/>
+                <path d="M4 12c0-3 4-6 8-6s8 3 8 6"/>
+                <path d="M4 12c0 3 4 6 8 6s8-3 8-6"/>
+              </svg>
+            </div>
+            <h3>Curious about what's next</h3>
+            <p>I'm fascinated by where psychology meets AI — especially in care, therapy, and how people relate to tools that feel almost human. That curiosity shapes everything I build.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ SERVICES ============================================ -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="services__header reveal">
+          <div>
+            <span class="section-eyebrow">What I offer</span>
+            <h2 class="section-title">Four ways I can <em>help.</em></h2>
+          </div>
+          <p>
+            Every engagement starts with a free 30-minute conversation, so we can figure out what's actually worth doing. From there, you can pick the one you need — or combine a few that make sense together.
+          </p>
+        </div>
+
+        <div class="services__list">
+          <!-- Service 1 -->
+          <article class="service-row reveal">
+            <span class="service-row__num">01</span>
+            <div class="service-row__body">
+              <h3>AI Audit Report</h3>
+              <p>
+                A clear, written report on where AI can realistically help your business — and where it can't. I'll map your workflows, surface the time-drains, and recommend specific tools and prompts you can start using tomorrow. No fluff, no buzzwords, no "you should explore AI."
+              </p>
+              <div class="service-row__tags">
+                <span class="service-row__tag">Workflow mapping</span>
+                <span class="service-row__tag">Tool recommendations</span>
+                <span class="service-row__tag">Prompt templates</span>
+                <span class="service-row__tag">Prioritised roadmap</span>
+              </div>
+            </div>
+            <div class="service-row__visual" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="3" width="16" height="18" rx="2"/>
+                <path d="M8 8h8M8 12h8M8 16h5"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-row reveal">
+            <span class="service-row__num">02</span>
+            <div class="service-row__body">
+              <h3>Simple Dashboards</h3>
+              <p>
+                Lightweight dashboards that pull your scattered data — spreadsheets, forms, tools — into one place you actually want to look at. Built for clarity, not complexity. Ideal for tracking the few numbers that really matter for your team.
+              </p>
+              <div class="service-row__tags">
+                <span class="service-row__tag">No-code & low-code</span>
+                <span class="service-row__tag">Custom KPIs</span>
+                <span class="service-row__tag">Auto-refresh</span>
+                <span class="service-row__tag">Easy to maintain</span>
+              </div>
+            </div>
+            <div class="service-row__visual" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9h18M9 21V9"/>
+                <path d="M13 14l2.5 2.5L20 12"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-row reveal">
+            <span class="service-row__num">03</span>
+            <div class="service-row__body">
+              <h3>Simple Websites</h3>
+              <p>
+                Clean, fast, mobile-friendly websites for small businesses, solo professionals, and side projects. Designed to look credible and load quickly — without a six-figure agency price tag or a giant tech stack you'll never touch again.
+              </p>
+              <div class="service-row__tags">
+                <span class="service-row__tag">Landing pages</span>
+                <span class="service-row__tag">Portfolios</span>
+                <span class="service-row__tag">Small business sites</span>
+                <span class="service-row__tag">SEO-ready</span>
+              </div>
+            </div>
+            <div class="service-row__visual" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="14" rx="2"/>
+                <path d="M3 8h18"/>
+                <circle cx="6.5" cy="6" r="0.6" fill="currentColor"/>
+                <circle cx="8.5" cy="6" r="0.6" fill="currentColor"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-row reveal">
+            <span class="service-row__num">04</span>
+            <div class="service-row__body">
+              <h3>AI Customer Service Bots</h3>
+              <p>
+                Smart chatbots that answer your customers, students, or members 24/7 — using your business's own information. Plug them into Telegram, WhatsApp, or your website. Great for small service businesses, tuition centres, clinics, and community groups who get the same questions every day but can't always be online to reply.
+              </p>
+              <p>
+                Think of a tuition centre where students message a Telegram bot at 11pm to ask <em>"what's the formula of speed?"</em> and get the right answer within seconds. Or a small café whose bot handles <em>"are you open today?"</em> while the owner is busy serving customers.
+              </p>
+              <div class="service-row__tags">
+                <span class="service-row__tag">24/7 auto-replies</span>
+                <span class="service-row__tag">Telegram, WhatsApp, web</span>
+                <span class="service-row__tag">Sends files &amp; notes</span>
+                <span class="service-row__tag">Trained on your info</span>
+                <span class="service-row__tag">Multi-language</span>
+              </div>
+            </div>
+            <div class="service-row__visual" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/>
+                <circle cx="9" cy="12" r="0.9" fill="currentColor"/>
+                <circle cx="12" cy="12" r="0.9" fill="currentColor"/>
+                <circle cx="15" cy="12" r="0.9" fill="currentColor"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ REAL WORK ============================================ -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-eyebrow">Real work</span>
+          <h2 class="section-title">Things I've actually <em>built.</em></h2>
+          <p class="section-intro">
+            Not hypotheticals. Here are two real projects — what the client needed, what I made, and how it works.
+          </p>
+        </div>
+
+        <div class="work__grid">
+
+          <!-- Case study 1: Altitude -->
+          <article class="work-card reveal">
+            <div class="work-card__header">
+              <span class="work-card__client">Altitude</span>
+              <div class="work-card__badges">
+                <span class="work-card__badge">Landing page</span>
+                <span class="work-card__badge">Dashboard</span>
+              </div>
+            </div>
+            <h3 class="work-card__title">A private-event platform and a build-week tracker — for a startup community.</h3>
+            <p class="work-card__desc">
+              Altitude runs high-signal events for founders, VCs, and operators. They needed two things: a landing page where invited guests could RSVP and see who else was coming, and a password-protected dashboard for tracking their build week.
+            </p>
+            <ul class="work-card__features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                Live attendee directory with industry filters (VC, founder, PE, family office) and a 12-seat cap
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                RSVP form that writes directly to a database — no manual email chasing
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                Separate password-protected progress tracker, backed by Google Sheets via Apps Script
+              </li>
+            </ul>
+            <div class="work-card__tags">
+              <span class="service-row__tag">Next.js</span>
+              <span class="service-row__tag">Google Apps Script</span>
+              <span class="service-row__tag">REST API</span>
+              <span class="service-row__tag">Attendee management</span>
+            </div>
+          </article>
+
+          <!-- Case study 2: Echo Cycling -->
+          <article class="work-card reveal">
+            <div class="work-card__header">
+              <span class="work-card__client">Echo Cycling</span>
+              <div class="work-card__badges">
+                <span class="work-card__badge">Telegram bot</span>
+              </div>
+            </div>
+            <h3 class="work-card__title">A Telegram bot that replaced a chaotic DM-and-spreadsheet workflow.</h3>
+            <p class="work-card__desc">
+              Echo Cycling is a bike shop. The owner was managing enquiries, orders, and customer updates through manual DMs and a messy spreadsheet. Now a Telegram bot handles both sides — customers and the owner.
+            </p>
+            <ul class="work-card__features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                Customers browse the catalogue, submit enquiries, and check their order status — entirely in Telegram
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                Enquiries are AI-scored and logged to Google Sheets automatically — no copy-pasting
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                Owner updates an order status in one command — customer gets notified instantly
+              </li>
+            </ul>
+            <div class="work-card__tags">
+              <span class="service-row__tag">Python</span>
+              <span class="service-row__tag">Telegram Bot API</span>
+              <span class="service-row__tag">Google Sheets</span>
+              <span class="service-row__tag">AI lead scoring</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ PROCESS ============================================ -->
+    <section class="process" id="process">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-eyebrow">How we'd work together</span>
+          <h2 class="section-title">A simple, <em>honest</em> process.</h2>
+          <p class="section-intro">
+            No long contracts, no agency theatre. Just a few clear steps to figure out if we're a fit and get something useful into your hands.
+          </p>
+        </div>
+
+        <ol class="process__steps" role="list">
+          <li class="process-step process-step--active reveal">
+            <span class="process-step__num">STEP 01</span>
+            <h4>Free intro call</h4>
+            <p>A 30-minute chat where you tell me what's slow, painful, or messy. I listen and ask questions.</p>
+          </li>
+          <li class="process-step process-step--active reveal">
+            <span class="process-step__num">STEP 02</span>
+            <h4>Scoped proposal</h4>
+            <p>I send a short proposal: what I'd build, what it costs, how long it takes. No surprises.</p>
+          </li>
+          <li class="process-step process-step--active reveal">
+            <span class="process-step__num">STEP 03</span>
+            <h4>Build & iterate</h4>
+            <p>I build in short cycles and check in often. You see progress weekly, not at "the big reveal."</p>
+          </li>
+          <li class="process-step process-step--active reveal">
+            <span class="process-step__num">STEP 04</span>
+            <h4>Handover & support</h4>
+            <p>I hand it over with simple instructions you can actually follow — and I'm around if you need a tweak.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================ CONTACT ============================================ -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__intro reveal">
+            <span class="section-eyebrow">Get in touch</span>
+            <h2 class="section-title">Let's see if we're a <em>fit.</em></h2>
+            <p>
+              The easiest way is to book a free 30-minute intro call — pick a time that works, and we'll have a chat. No pressure, no obligation. Even if you just want a second opinion on an AI idea, I'm happy to help.
+            </p>
+            <p>
+              Prefer to write first? Drop me an email and I'll get back within a couple of days.
+            </p>
+
+            <ul class="contact__methods" role="list">
+              <li class="contact__method">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+                <a href="mailto:thehumanloop.21@gmail.com">thehumanloop.21@gmail.com</a>
+              </li>
+              <li class="contact__method">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                <a href="https://calendly.com/thehumanloop-21/30min" target="_blank" rel="noopener noreferrer">Book a 30-min call</a>
+              </li>
+              <li class="contact__method">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6Z"/></svg>
+                <span>Based in Singapore · Working with clients globally</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="reveal">
+            <div class="calendly-wrap">
+              <!-- Calendly inline widget -->
+              <div class="calendly-inline-widget"
+                   data-url="https://calendly.com/thehumanloop-21/30min?hide_gdpr_banner=1&background_color=faf6ee&text_color=2a241c&primary_color=b85a3c"
+                   id="calendlyWidget"></div>
+              <div class="calendly-fallback" id="calendlyFallback" style="display:none;">
+                <p>Calendly couldn't load here. You can still book directly:</p>
+                <a href="https://calendly.com/thehumanloop-21/30min" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                  Open Calendly
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================ FOOTER ============================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <a href="#top" class="footer__brand">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="19" fill="currentColor" opacity="0.08"/>
+              <path d="M13 20a7 7 0 1 0 7-7 7 7 0 0 0-6.4 4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+              <circle cx="13" cy="23" r="2" fill="currentColor"/>
+            </svg>
+            <span>The Human Loop</span>
+          </a>
+          <p class="footer__tag">AI audits, dashboards & websites — built by a psychology student who cares about how people actually work.</p>
+        </div>
+
+        <div class="footer__col">
+          <h5>Explore</h5>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#why">Why</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Process</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h5>Get in touch</h5>
+          <ul role="list">
+            <li><a href="mailto:thehumanloop.21@gmail.com">Email</a></li>
+            <li><a href="https://calendly.com/thehumanloop-21/30min" target="_blank" rel="noopener noreferrer">Book a call</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <span>© <span id="year"></span> The Human Loop · Lim Siyu</span>
+        <span>Made with care in Singapore</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Calendly widget script -->
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+  <!-- App JS -->
+  <script src="./app.js" defer></script>
+</body>
+</html>
